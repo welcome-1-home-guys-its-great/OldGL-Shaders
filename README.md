@@ -11,6 +11,6 @@ OldGL Shaders is designed to bring enhanced atmospheric depth, lighting, and per
 
 ## Installation Instructions
 1. Ensure you have OptiFine installed for Minecraft 1.12.2.
-2. Download the OldGL Shaders `.zip` file from the **Releases** or **Files** section.
+2. Download the OldGL Shaders `.zip` file from the **Releases** section.
 3. Place the downloaded `.zip` file into your `.minecraft/shaderpacks` folder.
 4. Launch Minecraft 1.12.2, go to **Options > Video Settings > Shaders**, and select **OldGL Shaders**.
